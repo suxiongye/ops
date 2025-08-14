@@ -1,6 +1,7 @@
 [submodule "lib/pkp"]
 	path = lib/pkp
-	url = https://github.com/pkp/pkp-lib.git
+	url = https://github.com/suxiongye/pkp-lib.git
+	branch = chainmaker-3_5_0
 [submodule "plugins/generic/customBlockManager"]
 	path = plugins/generic/customBlockManager
 	url = https://github.com/pkp/customBlockManager.git
@@ -12,7 +13,8 @@
 	url = https://github.com/pkp/googleAnalytics.git
 [submodule "lib/ui-library"]
 	path = lib/ui-library
-	url = https://github.com/pkp/ui-library
+	url = https://github.com/suxiongye/ui-library
+	branch = chainmaker-3_5_0
 [submodule "plugins/generic/pdfJsViewer"]
 	path = plugins/generic/pdfJsViewer
 	url = https://github.com/pkp/pdfJsViewer.git
